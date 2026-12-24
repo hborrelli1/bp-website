@@ -249,7 +249,7 @@ const About = ({themeBackgroundUrl, aboutData}) => {
         )}
         <section className={styles['our-team']}>
           <div className={styles['content']}>
-            <h2>Our Team</h2>
+            <h2>Our Leadership Team</h2>
             <div className={styles['people-wrapper']}>
               {ourTeam.map(person => {
                 if (person.fields.fullBioPage) {
